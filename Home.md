@@ -5,7 +5,7 @@ This demo illustrates techniques for performing routine maintenance operations i
 * [Live Demo](http://darkstar.puremvc.org/content_header.html?url=http://employeemobile.appspot.com/&desc=PureMVC%20Java%20Demo:%20Employee%20Admin%20Mobile)
 
 ## Screenshot
-![PureMVC Java Demo: Employee Admin Mobile](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-Java-EmployeeAdmin.png)
+![PureMVC Java Demo: Employee Admin Mobile](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-Java-EmployeeAdmin-Mobile.png)
 
 ## Status
 Production - [Version 2.0](https://github.com/PureMVC/puremvc-java-demo-gwt-employeeadmin-mobile/blob/master/version.txt)
