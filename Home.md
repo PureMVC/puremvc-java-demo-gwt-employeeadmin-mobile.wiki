@@ -8,7 +8,7 @@ This demo illustrates techniques for performing routine maintenance operations i
 ![PureMVC Java Demo: Employee Admin Mobile](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-Java-EmployeeAdmin-Mobile.png)
 
 ## Status
-Production - [Version 2.0](https://github.com/PureMVC/puremvc-java-demo-gwt-employeeadmin-mobile/blob/master/version.txt)
+Production - [Version 1.0](https://github.com/PureMVC/puremvc-java-demo-gwt-employeeadmin-mobile/blob/master/version.txt)
 
 ## Platforms / Technologies
 * [Java](http://en.wikipedia.org/wiki/Java_(programming_language\))
